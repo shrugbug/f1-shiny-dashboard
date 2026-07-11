@@ -1,0 +1,19 @@
+---
+title: "About: STAT 385 Driver Performance Tracker"
+output: html_document
+---
+
+## Author
+- Shreya Sachdev (ssach3@illinois.edu)
+
+## Purpose
+This Shiny app explores 2023 Formula 1 race performance using a cached OpenF1 dataset. It lets users filter seasons and drivers, limit finishing positions, and compare gap-to-leader and lap metrics through interactive tables and plots. The goal is to deliver a lightweight, offline-ready analysis tool aligned with STAT 385 project requirements.
+
+## Data
+- Source: [OpenF1 API](https://openf1.org) (public, no auth). Data was downloaded once via `scripts/fetch_openf1_2023.R` and stored locally in `data/openf1_season_2023.rds`/`.csv` to keep the app offline and reproducible.
+- Contents: race sessions, session results, laps, and driver metadata for the 2023 season. Key fields include `season`, `race_label`, `race_date`, `session_name`, `country`, `circuit`, `driver_number`, `full_name`, `broadcast_name`, `team_name`, `team_colour`, `points`, `position`, `number_of_laps`, `dnf/dns/dsq`, `gap_to_leader`, `gap_to_leader_sec`, `fastest_lap`, and `total_time_min`.
+- Refresh: Run `Rscript scripts/fetch_openf1_2023.R` (requires network) to regenerate the local files.
+
+## References
+- OpenF1 API: https://openf1.org
+- STAT 385 Project Policy: https://fa25.stat385.org/project.html
